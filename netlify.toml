@@ -1,0 +1,7 @@
+[build]
+  publish = "build" # This is your build directory, confirm it's correct
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
